@@ -141,6 +141,10 @@ DOMAIN=todo.example.ru docker compose --profile https up -d --build
 ```
 
 
+### Веб-админка PostgreSQL
+
+На VPS Adminer подключается к сети `exam_proxy`, а Nginx проксирует `/exam/admin/` на `adminer:8080`. Запуск — `docker compose up -d adminer`. Для входа выберите PostgreSQL, сервер `db`, базу `todo` и роль `todo_reviewer`. Пароль берётся из серверного `.env`.
+
 ## Размещение БД
 
 Условия сверены по официальным источникам 7 декабря 2026 года.
