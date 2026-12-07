@@ -1,0 +1,14 @@
+.editor {
+  flex: 1;
+  min-width: 0;
+}
+
+.row {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.done {
+  text-decoration: line-through;
+  color: var(--muted);
+}

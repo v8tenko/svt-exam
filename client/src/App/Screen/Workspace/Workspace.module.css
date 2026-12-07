@@ -1,0 +1,15 @@
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 17rem);
+  gap: 1rem 1.5rem;
+  align-items: end;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--divider);
+}
+
+@media (max-width: 40rem) {
+  .toolbar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

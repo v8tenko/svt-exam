@@ -1,0 +1,36 @@
+{
+  "name": "todo-express-db",
+  "version": "1.0.0",
+  "description": "Список дел: Express + PostgreSQL + React",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "db:init": "node --env-file-if-exists=.env scripts/db-init.js",
+    "db:reviewer": "node --env-file-if-exists=.env scripts/create-reviewer.js",
+    "test": "node --env-file-if-exists=.env --test test/"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "http-errors": "^2.0.0",
+    "morgan": "^1.10.0",
+    "pg": "^8.16.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tanstack/react-query": "^5.90.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "clsx": "^2.1.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "supertest": "^7.1.0",
+    "vite": "^7.1.0"
+  }
+}

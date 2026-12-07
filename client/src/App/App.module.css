@@ -1,0 +1,37 @@
+:global(:root) {
+  --accent: light-dark(#303d4b, #b9c9dc);
+  --on-accent: light-dark(#fff, #17212b);
+  --danger: light-dark(#a22626, #f3a5a5);
+  --border: light-dark(#b4bac1, #68717b);
+  --divider: light-dark(#dce0e4, #353d46);
+  --muted: light-dark(#59626c, #aeb8c3);
+  --surface: light-dark(#fff, #1d232a);
+  --background: light-dark(#f5f6f7, #181d23);
+  --focus: light-dark(#245ca6, #a0c9ff);
+
+  color: light-dark(#20262d, #e8ecf1);
+  color-scheme: light dark;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+:global(body) {
+  margin: 0;
+  background: var(--background);
+}
+
+:global(:focus-visible) {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.page {
+  max-width: 46rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 3rem) clamp(1rem, 4vw, 2rem);
+}
+
+.page h1 {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
